@@ -2,7 +2,9 @@
 # Diagrama de clases
 ![D Clases!Diagrama de Clases_1](https://user-images.githubusercontent.com/29072142/205429340-28a1fc39-34e3-4e1b-b2de-d6c85ff262b0.jpg)
 # Diagramas de caso de uso 
-[Diagrama de Caso de uso detallado.xlsx](https://github.com/Pab10Suarez/Mathwars/files/10145894/Diagrama.de.Caso.de.uso.detallado.xlsx)
+[Diagrama de Caso de uso detallado.xlsx](https://github.com/Pab10Suarez/Mathwars/files/10145894/Diagrama.de.Caso.de.uso.de
+![ModelSprint3!UseCaseDiagram1_0](https://user-images.githubusercontent.com/29072142/205429627-a2d99c8d-58b2-478a-b833-d16a46180114.jpg)
+tallado.xlsx)
 
 # Diagramas de estado
 [Diagramas de Estados.xlsx](https://github.com/Pab10Suarez/Mathwars/files/10145893/Diagramas.de.Estados.xlsx)
